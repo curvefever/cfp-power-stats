@@ -450,8 +450,8 @@
   "PWR_HOOK": {
     "defense": 50,
     "cooldown": 7000,
-    "effect-duration": 4500,
-    "angle": 90,
+    "effect-duration": 7500,
+    "angle": 45,
     "game-mode": {
       "TEAMS_SURVIVAL": {
         "cooldown": 6000
