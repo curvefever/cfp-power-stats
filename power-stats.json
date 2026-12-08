@@ -194,9 +194,9 @@
     "cooldown": 6000,
     "thickness": 8,
     "windup-time": 600,
-    "rotate-multiplier": 0.035,
+    "rotate-multiplier": 0.08,
     "speed-multiplier": 0.3,
-    "duration": 80,
+    "duration": 400,
     "distance": null
   },
   "SHOT_BOOMERANG": {
