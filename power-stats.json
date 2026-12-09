@@ -18,7 +18,7 @@
     "cooldown": 4000,
     "initial-cooldown": 4500,
     "bullet-size": 4,
-    "explosion-radius": 8.5,
+    "explosion-radius": 10,
     "bullet-speed": 5,
     "hole-radius": 0,
     "range": 999999,
