@@ -480,15 +480,15 @@
     "cooldown": 6250,
     "activation-delay": 325,
     "throw-speed": 5,
-    "range": 300,
+    "range": 450,
     "copy-direction": true,
     "freeze-on-schedule": true,
     "game-mode": {
       "TEAMS_SURVIVAL": {
-        "cooldown": 9250
+        "cooldown": 8000
       },
       "ONE_VS_ONE_DEFAULT": {
-        "cooldown": 6750
+        "range": 300
       },
       "TEAMS_CLASSIC": {
         "cooldown": 6500,
