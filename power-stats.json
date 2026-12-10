@@ -417,8 +417,8 @@
   },
   "PWR_SHIELD": {
     "defense": 250,
-    "effect-duration": 1500,
-    "radius": 20,
+    "effect-duration": 1000,
+    "radius": 17.5,
     "bounce-attack-modifier": 0.8,
     "bounce": true,
     "cooldown": 7000,
