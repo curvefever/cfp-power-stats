@@ -2,8 +2,6 @@
   "item-manual-time": 600,
   "item-throw-speed-multiplier": 0,
   "item-throw-cooldown-multiplier": 0,
-  "item-despawn-on-death": true,
-  "item-despawn-on-death-delay": 3000,
   "no-module-defense": 0,
   "flat-score-exponent": 0.7,
   "flat-defense-boost-threshold": 0.75,
@@ -18,7 +16,7 @@
     "cooldown": 4000,
     "initial-cooldown": 4500,
     "bullet-size": 4,
-    "explosion-radius": 10,
+    "explosion-radius": 8.5,
     "bullet-speed": 5,
     "hole-radius": 0,
     "range": 999999,
@@ -60,10 +58,6 @@
     "travel-radius": 10,
     "trigger-radius": 39,
     "activation-delay": 580,
-    "shrink-delay": 7000,
-    "shrink-duration": 1500,
-    "shrink-min-radius": 20,
-    "shrink-despawn": false,
     "throw-speed": 5,
     "effect-duration": 5000,
     "collide-while-moving": false,
@@ -187,17 +181,15 @@
     "cooldown": 3500,
     "bullet-speed": 3,
     "search-radius": 45,
-    "homing-speed": 5,
-    "prediction-ticks": 10
+    "turn-angle": 32
   },
   "SHOT_LASER": {
     "not-use-group": true,
-    "initial-cone-range": 120,
-    "initial-cone-angle": 45,
-    "attack": 167,
-    "attack-flat": 25,
-    "initial-cone-attack": 67,
-    "initial-cone-attack-flat": 15,
+    "max-attack": 140,
+    "max-attack-flat": 21,
+    "min-attack": 140,
+    "min-attack-flat": 21,
+    "min-attack-angle": 15,
     "defense": 0,
     "cooldown": 6000,
     "thickness": 8,
@@ -205,15 +197,12 @@
     "rotate-multiplier": 0.035,
     "speed-multiplier": 0.3,
     "duration": 80,
-    "falloff-start-distance": 300,
-    "falloff-distance": 850,
-    "falloff-min-multiplier": 0.4,
     "distance": null
   },
   "SHOT_BOOMERANG": {
     "attack": 100,
     "attack-flat": 15,
-    "bullet-size": 7,
+    "bullet-size": 4,
     "bullet-speed": 6,
     "cooldown": 5000,
     "throw-distance": 150,
@@ -298,8 +287,6 @@
     "attack": 113,
     "attack-flat": 17,
     "trigger-radius": 35,
-    "max-active-mines": 3,
-    "overflow-explosion-radius": 47.5,
     "activation-delay": 500,
     "game-mode": {
       "ONE_VS_ONE_DEFAULT": {
@@ -317,7 +304,7 @@
     "attack-flat": 23,
     "trigger-radius": 60,
     "activation-delay": 500,
-    "explode-delay": 400,
+    "explode-delay": 450,
     "cooldown": 6500,
     "game-mode": {
       "TEAMS_CLASSIC": {
@@ -345,10 +332,9 @@
     "trigger-radius": 35,
     "reveal-duration": 500,
     "reveal-interval": 2000,
-    "life-duration": 200000,
+    "life-duration": 20000,
     "blink-speed": 1,
     "hidden-alpha": 0,
-    "item-despawn-on-death": false,
     "game-mode": {
       "ONE_VS_ONE_DEFAULT": {
         "trigger-radius": 33
@@ -400,8 +386,8 @@
     "ease-in-duration": 0,
     "ease-out-duration": 0,
     "effect-duration": 2700,
-    "speed-multiplier": 1.9,
-    "rotate-multiplier": 1.55,
+    "speed-multiplier": 2,
+    "rotate-multiplier": 1.65,
     "game-mode": {
       "TEAMS_SURVIVAL": {
         "initial-cooldown": 7000
@@ -417,15 +403,12 @@
   },
   "PWR_SHIELD": {
     "defense": 250,
-    "effect-duration": 1000,
-    "radius": 17.5,
+    "effect-duration": 1500,
+    "radius": 25,
     "bounce-attack-modifier": 0.8,
     "bounce": true,
-    "cooldown": 7000,
+    "cooldown": 5000,
     "game-mode": {
-      "ONE_VS_ONE_DEFAULT": {
-        "cooldown": 7500
-      },
       "TEAMS_CLASSIC": {
         "defense": 300
       }
@@ -483,15 +466,15 @@
     "cooldown": 6250,
     "activation-delay": 325,
     "throw-speed": 5,
-    "range": 450,
+    "range": 300,
     "copy-direction": true,
     "freeze-on-schedule": true,
     "game-mode": {
       "TEAMS_SURVIVAL": {
-        "cooldown": 8000
+        "cooldown": 9250
       },
       "ONE_VS_ONE_DEFAULT": {
-        "range": 300
+        "cooldown": 6750
       },
       "TEAMS_CLASSIC": {
         "cooldown": 6500,
@@ -504,11 +487,6 @@
     "cooldown": 6250,
     "hole-radius": 23,
     "hole-in-front": 25,
-    "ease-in-duration": 0,
-    "ease-out-duration": 350,
-    "effect-duration": 350,
-    "speed-multiplier": 0.1,
-    "rotate-multiplier": 1,
     "game-mode": {
       "TEAMS_SURVIVAL": {
         "cooldown": 7000
